@@ -1,0 +1,19 @@
+appId: com.lexicallabyrinth.desktop
+productName: Lexical Labyrinth
+asar: true
+compression: normal
+directories:
+  buildResources: build
+  output: release
+files:
+  - dist/**/*
+  - electron/**/*
+  - build/icon.ico
+  - package.json
+win:
+  icon: build/icon.ico
+  target:
+    - target: portable
+      arch:
+        - x64
+  artifactName: Lexical-Labyrinth-${version}-Portable.${ext}
